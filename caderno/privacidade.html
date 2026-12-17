@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3D6B35" />
+  <title>Política de privacidade | Caderno da Colheita de Café</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; background: #F5F6F1; color: #23281E; font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 .25rem; }
+    h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+    p, li { margin: .4rem 0; }
+    ul { padding-left: 1.25rem; }
+    .muted { color: #5E6553; font-size: .95rem; }
+    .box { background: #fff; border: 2px solid #3D6B35; border-radius: 14px; padding: 1rem 1.1rem; margin: 1.25rem 0; }
+    a { color: #2E5228; font-weight: 700; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidade</h1>
+  <p class="muted">Caderno da Colheita de Café. Atualizada em 17 de dezembro de 2026.</p>
+
+  <div class="box">
+    <p><b>Resumo:</b> o que você anota fica guardado no seu aparelho. Se você criar uma conta, uma cópia vai para a internet
+      trancada com a sua senha, antes de sair do aparelho. Nós não temos essa senha e não conseguimos ler os seus dados.
+      Não vendemos, não compartilhamos e não usamos nada para propaganda.</p>
+  </div>
+
+  <h2>O que o app guarda</h2>
+  <p>Os registros que você mesmo anota: pessoas, safras, propriedades, trabalhos, quantidades colhidas, pagamentos,
+    adiantamentos, despesas, contas e vendas. O app não pede CPF, documentos, localização, fotos, contatos do celular
+    nem acesso à câmera.</p>
+
+  <h2>Onde os dados ficam</h2>
+  <ul>
+    <li><b>Sem conta:</b> tudo fica só no aparelho, dentro do navegador (Chrome). Nada é enviado pela internet.</li>
+    <li><b>Com conta:</b> o caderno também é guardado num servidor (Supabase, região de São Paulo), mas trancado no próprio
+      aparelho com criptografia AES-256 antes de ser enviado. A chave sai da sua senha e nunca vai para o servidor.
+      Lá fica só texto embaralhado, que ninguém consegue abrir sem a sua senha, nem quem administra o servidor.</li>
+    <li><b>Cópia de segurança:</b> o arquivo que você salva também vai trancado com uma senha escolhida por você.</li>
+  </ul>
+
+  <h2>Dados da conta</h2>
+  <p>Para a conta funcionar, o servidor guarda o seu e-mail e um código tirado da sua senha (não a senha em si). O e-mail
+    serve só para você entrar. Não mandamos propaganda.</p>
+
+  <h2>O que não fazemos</h2>
+  <ul>
+    <li>Não vendemos nem compartilhamos dados com ninguém.</li>
+    <li>Não usamos anúncios, rastreadores nem ferramentas de análise de uso.</li>
+    <li>Não lemos o seu caderno: sem a sua senha, não é possível.</li>
+  </ul>
+
+  <h2>Esqueceu a senha</h2>
+  <p>Como só você tem a chave, não existe recuperação de senha. Os dados que estão no aparelho continuam lá, e você pode
+    salvar uma cópia de segurança. O caderno guardado no servidor não pode ser aberto sem a senha.</p>
+
+  <h2 id="apagar-conta">Como apagar a sua conta e os seus dados</h2>
+  <ul>
+    <li><b>Pelo app:</b> Configurações, depois Conta, depois "Apagar minha conta". A conta e o caderno guardado no servidor
+      são apagados na hora e não voltam.</li>
+    <li><b>Sem o app:</b> mande um e-mail para <a href="mailto:cadernocolheita@gmail.com?subject=Apagar%20minha%20conta">cadernocolheita@gmail.com</a>
+      com o assunto "Apagar minha conta", a partir do e-mail cadastrado. A conta e todos os dados dela no servidor são
+      apagados em até 7 dias.</li>
+    <li><b>Dados no aparelho:</b> em Configurações, "Apagar tudo e começar do zero", ou limpando os dados do site no Chrome.</li>
+  </ul>
+  <p>Depois de apagada, a conta não pode ser recuperada.</p>
+
+  <h2>Crianças</h2>
+  <p>O app é feito para adultos que trabalham com a colheita e não é direcionado a crianças.</p>
+
+  <h2>Contato</h2>
+  <p>Dúvidas sobre privacidade: <a href="mailto:cadernocolheita@gmail.com">cadernocolheita@gmail.com</a>.</p>
+
+  <p class="muted"><a href="./">Voltar para o app</a></p>
+</main>
+</body>
+</html>
