@@ -1,11 +1,10 @@
 /* =========================================================
    Portfólio da Josiane Bueno
    Linguagem visual: sebo, na versão sóbria. Parede caiada,
-   papel liso, etiqueta datilografada e um varal de cordel
-   com os projetos.
+   papel liso e um varal de cordel com os projetos.
    ========================================================= */
 
-/* ---------- Fontes (moram no projeto, licença OFL) ---------- */
+/* ---------- Fonte (mora no projeto, licença OFL) ---------- */
 @font-face {
   font-family: "Source Sans 3";
   src: url("../fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
@@ -18,30 +17,6 @@
   src: url("../fonts/source-sans-3-latin-wght-italic.woff2") format("woff2");
   font-weight: 200 900;
   font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Caveat";
-  src: url("../fonts/caveat-latin-600-normal.woff2") format("woff2");
-  font-weight: 600;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Caveat";
-  src: url("../fonts/caveat-latin-700-normal.woff2") format("woff2");
-  font-weight: 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Courier Prime";
-  src: url("../fonts/courier-prime-latin-400-normal.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Courier Prime";
-  src: url("../fonts/courier-prime-latin-700-normal.woff2") format("woff2");
-  font-weight: 700;
   font-display: swap;
 }
 
@@ -65,8 +40,6 @@
   --sombra-papel: 2px 3px 0 rgba(31, 28, 25, 0.16);
   --sombra-solta: 0 10px 18px -10px rgba(31, 28, 25, 0.45);
 
-  --mao: "Caveat", "Segoe Print", cursive;
-  --maquina: "Courier Prime", "Courier New", monospace;
   --texto: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
 
   --largura: 1120px;
@@ -155,7 +128,7 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 
 /* ---------- Peças do sebo ---------- */
 
-/* Etiqueta de tombo, datilografada, com furinho */
+/* Etiqueta do ano */
 .etiqueta {
   display: inline-flex;
   align-items: center;
@@ -165,7 +138,7 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
   color: var(--tinta);
   border: 1px solid var(--tinta);
   border-radius: 3px 12px 12px 3px;
-  font-family: var(--maquina);
+  font-family: var(--texto);
   font-size: 0.92rem;
   line-height: 1.3;
 }
@@ -219,7 +192,8 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 
 .brand {
   color: var(--tinta);
-  font: 700 2rem/1 var(--mao);
+  font: 750 1.35rem/1 var(--texto);
+  letter-spacing: -0.01em;
   text-decoration: none;
 }
 .brand:hover { background: none; color: var(--caneta); }
@@ -268,10 +242,11 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 }
 
 .abertura h1 {
-  font-family: var(--mao);
-  font-weight: 700;
-  font-size: clamp(3.6rem, 8vw, 5.8rem);
-  line-height: 0.95;
+  font-family: var(--texto);
+  font-weight: 800;
+  font-size: clamp(2.8rem, 6.5vw, 4.4rem);
+  letter-spacing: -0.025em;
+  line-height: 1;
 }
 .subtitulo-abertura { margin: 6px 0 22px; font-size: 1.35rem; font-weight: 650; color: var(--tinta-fraca); }
 
@@ -291,7 +266,7 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 .ficha-catalogo dl { margin: 0; }
 .ficha-catalogo div { display: grid; grid-template-columns: 7.4em 1fr; gap: 10px; padding: 11px 0; border-bottom: 1px dashed var(--contorno); }
 .ficha-catalogo div:last-child { border-bottom: 0; }
-.ficha-catalogo dt { color: var(--tinta-fraca); font-family: var(--maquina); font-size: 0.95rem; padding-top: 2px; }
+.ficha-catalogo dt { color: var(--tinta-fraca); font-family: var(--texto); font-size: 0.95rem; padding-top: 2px; }
 .ficha-catalogo dd { margin: 0; line-height: 1.45; }
 
 /* ---------- O varal de cordel ---------- */
@@ -374,8 +349,8 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 .folheto .capa img { width: 100%; height: 100%; object-fit: cover; object-position: 12% 50%; }
 .folheto .capa svg { width: 58%; height: auto; fill: none; stroke: #1f1c19; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
-.folheto .titulo-folheto { margin-top: 8px; font: 700 1.45rem/1 var(--mao); text-align: center; }
-.folheto .ano { font: 400 0.8rem/1.2 var(--maquina); text-align: center; margin-top: 4px; }
+.folheto .titulo-folheto { margin-top: 10px; font: 700 1.05rem/1.15 var(--texto); text-align: center; }
+.folheto .ano { font: 400 0.85rem/1.2 var(--texto); text-align: center; margin-top: 3px; }
 
 .varal-dica { display: none; }
 
@@ -423,7 +398,7 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 .projeto:nth-child(even) .projeto-texto { padding: 34px 20px 32px 34px; }
 
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-bottom: 14px; }
-.status { font-family: var(--maquina); font-size: 0.92rem; color: var(--tinta-fraca); }
+.status { font-family: var(--texto); font-size: 0.92rem; color: var(--tinta-fraca); }
 
 .projeto h3 { font-size: clamp(1.9rem, 3.4vw, 2.5rem); font-weight: 800; letter-spacing: -0.01em; margin-bottom: 6px; }
 .projeto .tipo { color: var(--tinta-fraca); font-style: italic; margin-bottom: 14px; }
@@ -470,8 +445,6 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
   color: #1f1c19;
   text-align: center;
 }
-.capa-texto strong { font: 700 2.6rem/1 var(--mao); }
-.capa-texto span { font: 400 0.85rem/1.3 var(--maquina); }
 .capa-texto svg { width: 64px; height: 64px; fill: none; stroke: #1f1c19; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .capa-gol { background: var(--verde); }
 .capa-movedb { background: var(--amarelo); }
@@ -515,7 +488,7 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 .lista-experiencia { padding: 8px 32px; background: var(--papel); border: 1px solid var(--contorno); box-shadow: var(--sombra-papel); }
 .lista-experiencia article { padding: 24px 0; border-bottom: 1px dashed var(--contorno); }
 .lista-experiencia article:last-child { border-bottom: 0; }
-.lista-experiencia .quando { margin: 0 0 4px; font: 400 0.95rem/1.4 var(--maquina); color: var(--tinta-fraca); }
+.lista-experiencia .quando { margin: 0 0 4px; font: 400 0.95rem/1.4 var(--texto); color: var(--tinta-fraca); }
 .lista-experiencia h3 { font-size: 1.3rem; line-height: 1.3; }
 .lista-experiencia .onde { margin: 2px 0 10px; font-style: italic; color: var(--tinta-fraca); }
 .lista-experiencia ul { margin: 0; padding-left: 20px; }
@@ -567,7 +540,7 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 .contato-dados { margin: 0; padding: 32px 40px; }
 .contato-dados div { padding: 10px 0; border-bottom: 1px solid var(--contorno); }
 .contato-dados div:last-child { border-bottom: 0; }
-.contato-dados dt { font: 400 0.9rem/1.4 var(--maquina); color: var(--tinta-fraca); }
+.contato-dados dt { font: 400 0.9rem/1.4 var(--texto); color: var(--tinta-fraca); }
 .contato-dados dd { margin: 2px 0 0; font-weight: 600; overflow-wrap: anywhere; }
 
 /* ---------- Rodapé ---------- */
@@ -584,7 +557,7 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 .case-hero { padding: 40px 0 24px; }
 .case-hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 56px; align-items: center; }
 .case-hero h1 { font-size: clamp(2.6rem, 6vw, 4rem); font-weight: 750; letter-spacing: -0.02em; line-height: 1.02; margin: 10px 0 18px; }
-.case-hero .tipo { font-family: var(--maquina); color: var(--tinta-fraca); margin: 0; }
+.case-hero .tipo { font-family: var(--texto); color: var(--tinta-fraca); margin: 0; }
 .case-lead { font-size: 1.25rem; max-width: 30em; }
 .case-hero .botoes { margin-top: 24px; }
 .case-hero-imagem { position: relative; padding: 12px; background: var(--papel); border: 1px solid var(--contorno); box-shadow: var(--sombra-papel); }
@@ -602,7 +575,7 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 }
 .case-facts div { padding: 14px 0; border-bottom: 1px dashed var(--contorno); }
 .case-facts div:last-child { border-bottom: 0; }
-.case-facts small { display: block; margin-bottom: 4px; font: 400 0.92rem/1.3 var(--maquina); color: var(--tinta-fraca); }
+.case-facts small { display: block; margin-bottom: 4px; font: 400 0.92rem/1.3 var(--texto); color: var(--tinta-fraca); }
 .case-facts strong { display: block; font-weight: 600; line-height: 1.45; }
 
 .case-article { max-width: 40em; }
@@ -615,7 +588,7 @@ a:hover { background: color-mix(in srgb, var(--marca-texto) 55%, transparent); c
 .case-proof-grid strong { display: block; margin-bottom: 6px; line-height: 1.25; }
 .case-proof-grid span { font-size: 1rem; color: var(--tinta-fraca); }
 .next-project { margin-top: 56px; padding-top: 20px; border-top: 1.5px dashed var(--contorno); }
-.next-project span { display: block; font-family: var(--maquina); color: var(--tinta-fraca); font-size: 0.95rem; }
+.next-project span { display: block; font-family: var(--texto); color: var(--tinta-fraca); font-size: 0.95rem; }
 .next-project a { font-size: 1.4rem; font-weight: 700; }
 
 /* ---------- 404 ---------- */
@@ -660,7 +633,7 @@ body.reduce-motion *::after { animation: none !important; transition: none !impo
     background: linear-gradient(var(--barbante), var(--barbante)) 0 10px / 100% 2px no-repeat;
   }
   .folheto { flex: 0 0 136px; scroll-snap-align: start; --y: 0px !important; }
-  .varal-dica { display: block; margin: 4px 20px 0; font: 400 0.92rem/1.3 var(--maquina); color: var(--tinta-fraca); }
+  .varal-dica { display: block; margin: 4px 20px 0; font-size: 0.95rem; color: var(--tinta-fraca); }
 }
 
 @media (max-width: 760px) {
