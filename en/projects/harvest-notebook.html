@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Caderno da Colheita de Café: a mobile-first web app built by Josiane Bueno.">
+  <meta name="theme-color" content="#eceee6">
+  <meta property="og:title" content="Caderno da Colheita de Café | Case study">
+  <meta property="og:description" content="A web app to manage the season, workers, tasks and payments of a coffee harvest.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://satomoit.github.io/portfolio/en/projects/harvest-notebook.html">
+  <meta property="og:image" content="https://satomoit.github.io/portfolio/assets/img/og-portfolio.png">
+  <link rel="canonical" href="https://satomoit.github.io/portfolio/en/projects/harvest-notebook.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://satomoit.github.io/portfolio/projetos/caderno-colheita.html">
+  <link rel="alternate" hreflang="en" href="https://satomoit.github.io/portfolio/en/projects/harvest-notebook.html">
+  <title>Caderno da Colheita de Café | Case study | Josiane Bueno</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <script>
+    try {
+      var t = localStorage.getItem('portfolio-theme');
+      document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo">Skip to content</a>
+
+  <header class="case-header">
+    <div class="container">
+      <a class="back-link" href="../index.html#caderno">Back to the portfolio</a>
+      <div class="header-actions">
+        <a class="idioma" href="../../projetos/caderno-colheita.html" hreflang="pt-BR" lang="pt-BR" title="Ler em português">PT</a>
+        <button class="icon-button motion-toggle" type="button" aria-label="Reduce motion" title="Reduce motion">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l2-6 4 12 2-6h5"/></svg>
+        </button>
+        <button class="icon-button theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8 8 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="case-hero">
+      <div class="container case-hero-grid">
+        <div>
+          <p class="tipo">Personal project, web app in development</p>
+          <h1>Caderno da Colheita de Café</h1>
+          <p class="case-lead">A "coffee harvest notebook": an app to keep track of the season, workers, tasks, payments and advances, designed to be clear on a phone.</p>
+        </div>
+        <div class="case-hero-celular" role="img" aria-label="Drawing of a phone showing the Caderno da Colheita app">
+          <div class="phone-mockup large" aria-hidden="true">
+            <div class="phone-notch"></div>
+            <div class="app-screen">
+              <div class="app-head"><span>Caderno da Safra</span><i></i></div>
+              <div class="app-banner"><small>Safra atual</small><strong>Colheita 2026</strong></div>
+              <div class="app-stats"><span><small>balaios</small><b>128</b></span><span><small>a pagar</small><b>R$ 840</b></span></div>
+              <div class="app-list"><i></i><span><b>João</b><small>12 balaios registrados</small></span><strong>R$ 360</strong></div>
+              <div class="app-list"><i></i><span><b>Maria</b><small>Pagamento realizado</small></span><strong>Pago</strong></div>
+              <div class="app-action">+ registrar trabalho</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-layout">
+      <aside class="case-facts">
+        <div><small>My role</small><strong>Requirements gathering, user flows, UX/UI and front-end development</strong></div>
+        <div><small>Audience</small><strong>A real user who runs a small coffee harvest</strong></div>
+        <div><small>Status</small><strong>Interface and main flows being refined</strong></div>
+        <div><small>Platform</small><strong>Web app designed for Android phones</strong></div>
+      </aside>
+
+      <article class="case-article">
+        <h2>The problem</h2>
+        <p>Records of harvested baskets, agreed rates, payments and advances tend to be scattered across notebooks, messages and memory. That makes it easy to forget things, miscalculate and lose track of what has already been paid.</p>
+
+        <h2>A solution for a real person</h2>
+        <p>The project started from the needs of one specific user. That is why the decisions favor plain language, clear buttons, readable text and quick access to what matters most, instead of copying a generic admin system.</p>
+
+        <h2>What is already done</h2>
+        <div class="case-proof-grid">
+          <article><strong>Built for phones</strong><span>Screens and actions organized for frequent use on a phone.</span></article>
+          <article><strong>Protected forms</strong><span>Accidental submissions are prevented, and unsaved changes trigger a warning.</span></article>
+          <article><strong>Clear payment rules</strong><span>Work, payments, advances and history are handled separately.</span></article>
+        </div>
+
+        <h2>Experience decisions</h2>
+        <ul>
+          <li>The most important information comes first; details live in expandable areas.</li>
+          <li>Form buttons have explicit behavior to avoid saving by accident.</li>
+          <li>Navigation protects unsaved changes and lets the user keep filling in the form.</li>
+          <li>Demo data is clearly labeled so it is never confused with real records.</li>
+          <li>The interface takes text size, readability and easy-to-tap buttons into account.</li>
+        </ul>
+
+        <h2>Next steps</h2>
+        <ul>
+          <li>Finish refining the flows and test them with the user.</li>
+          <li>Add data storage and sign-in after the experience is validated.</li>
+          <li>Prepare a public demo without personal data.</li>
+          <li>Evaluate installing it as a PWA or packaging it for Android.</li>
+        </ul>
+
+        <h2>Current limits</h2>
+        <p>It is not a finished Android app yet: it is a web app in development, designed to be used on a phone. Saving data permanently and publishing an open version are the next steps.</p>
+
+        <h2>What I am learning</h2>
+        <p>This project is growing my experience with requirements gathering, flow design, error prevention, business rules and building interfaces for people who are not used to technology.</p>
+
+        <div class="next-project"><span>Another project</span><a href="tinea.html">Tinea</a></div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Josiane Bueno</p>
+      <div class="footer-links">
+        <a href="mailto:josiane.bueno.dev@gmail.com">Email</a>
+        <a href="https://github.com/Satomoit" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/josiane-de-f%C3%A1tima-bueno-362461326/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="../../assets/docs/Resume-Josiane-Bueno.pdf" download="Resume-Josiane-Bueno.pdf">Résumé</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

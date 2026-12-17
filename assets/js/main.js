@@ -7,6 +7,10 @@
   const nav = document.querySelector('.main-nav');
   const year = document.querySelector('#current-year');
   const themeColor = document.querySelector('meta[name="theme-color"]');
+  const en = (root.lang || '').toLowerCase().startsWith('en');
+  const t = en
+    ? { light: 'Switch to light mode', dark: 'Switch to dark mode', motionOn: 'Turn animations on', motionOff: 'Reduce motion', open: 'Open menu', close: 'Close menu' }
+    : { light: 'Ativar modo claro', dark: 'Ativar modo escuro', motionOn: 'Ativar animações', motionOff: 'Reduzir movimento', open: 'Abrir menu', close: 'Fechar menu' };
 
 
   const storage = {
@@ -36,8 +40,8 @@
 
   function updateThemeLabels() {
     themeButtons.forEach((button) => {
-      button.setAttribute('aria-label', root.dataset.theme === 'dark' ? 'Ativar modo claro' : 'Ativar modo escuro');
-      button.setAttribute('title', root.dataset.theme === 'dark' ? 'Ativar modo claro' : 'Ativar modo escuro');
+      button.setAttribute('aria-label', root.dataset.theme === 'dark' ? t.light : t.dark);
+      button.setAttribute('title', root.dataset.theme === 'dark' ? t.light : t.dark);
     });
   }
 
@@ -64,7 +68,7 @@
   function updateMotionLabel() {
     if (!motionButton) return;
     const motionIsOff = body.classList.contains('reduce-motion');
-    const label = motionIsOff ? 'Ativar animações' : 'Reduzir movimento';
+    const label = motionIsOff ? t.motionOn : t.motionOff;
     motionButton.setAttribute('aria-label', label);
     motionButton.setAttribute('title', label);
     motionButton.classList.toggle('is-off', motionIsOff);
@@ -88,7 +92,7 @@
   function setMenuState(open) {
     if (!menuButton || !nav) return;
     menuButton.setAttribute('aria-expanded', String(open));
-    menuButton.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    menuButton.setAttribute('aria-label', open ? t.close : t.open);
     nav.classList.toggle('open', open);
     body.classList.toggle('menu-open', open);
   }

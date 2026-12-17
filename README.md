@@ -46,7 +46,8 @@ O portfólio também apresenta experiências com C, C++, TypeScript, React, Reac
 - Opção para reduzir ou desativar animações
 - Navegação por teclado e link para pular ao conteúdo
 - Estudos de caso individuais para os principais projetos
-- Currículo profissional em PDF
+- Versão em inglês (`/en/`), com botão para trocar o idioma
+- Currículo em PDF, em português e em inglês
 - Metadados para compartilhamento em redes sociais
 - Página personalizada de erro 404
 - Sitemap e arquivo `robots.txt`
@@ -60,7 +61,8 @@ portfolio/
 │   ├── css/
 │   │   └── style.css
 │   ├── docs/
-│   │   └── Curriculo-Josiane-Bueno.pdf
+│   │   ├── Curriculo-Josiane-Bueno.pdf
+│   │   └── Resume-Josiane-Bueno.pdf
 │   ├── fonts/
 │   │   └── (Source Sans 3, licença OFL)
 │   ├── img/
@@ -70,6 +72,11 @@ portfolio/
 │   │   └── tinea-preview.png
 │   └── js/
 │       └── main.js
+├── en/
+│   ├── index.html
+│   └── projects/
+│       ├── harvest-notebook.html
+│       └── tinea.html
 ├── projetos/
 │   ├── caderno-colheita.html
 │   └── tinea.html
