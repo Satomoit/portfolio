@@ -1,32 +1,33 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Estudo de caso do Caderno da Colheita de Café, aplicação mobile-first criada por Josiane Bueno para organizar safras, trabalhadores e pagamentos.">
-  <meta name="theme-color" content="#090910">
-  <meta name="author" content="Josiane Bueno">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="Caderno da Colheita de Café: aplicação web pensada para celular, desenvolvida por Josiane Bueno.">
+  <meta name="theme-color" content="#eceee6">
   <meta property="og:title" content="Caderno da Colheita de Café | Estudo de caso">
-  <meta property="og:description" content="Aplicação mobile-first criada para uma usuária real organizar uma pequena colheita de café.">
+  <meta property="og:description" content="Aplicação web para organizar safras, trabalhadores, serviços e pagamentos de uma colheita de café.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://satomoit.github.io/portfolio/projetos/caderno-colheita.html">
   <meta property="og:image" content="https://satomoit.github.io/portfolio/assets/img/og-portfolio.png">
   <link rel="canonical" href="https://satomoit.github.io/portfolio/projetos/caderno-colheita.html">
   <title>Caderno da Colheita de Café | Estudo de caso | Josiane Bueno</title>
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script>document.documentElement.classList.add('js');</script>
+  <script>
+    try {
+      var t = localStorage.getItem('portfolio-theme');
+      document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/main.js" defer></script>
 </head>
 <body class="case-page">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
   <header class="case-header">
     <div class="container">
-      <a class="back-link" href="../index.html#projetos">← Voltar ao portfólio</a>
+      <a class="back-link" href="../index.html#caderno">Voltar ao portfólio</a>
       <div class="header-actions">
         <button class="icon-button motion-toggle" type="button" aria-label="Reduzir movimento" title="Reduzir movimento">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l2-6 4 12 2-6h5"/></svg>
@@ -40,88 +41,88 @@
   </header>
 
   <main id="conteudo">
-    <section class="case-hero harvest-case">
+    <section class="case-hero">
       <div class="container case-hero-grid">
-        <div class="reveal">
-          <p class="eyebrow">Projeto pessoal · Aplicação mobile-first em desenvolvimento</p>
+        <div>
+          <p class="tipo">Projeto pessoal, aplicação web em desenvolvimento</p>
           <h1>Caderno da Colheita de Café</h1>
-          <p class="case-lead">Uma aplicação pensada para organizar safras, trabalhadores, serviços, pagamentos e adiantamentos com clareza no celular.</p>
+          <p class="case-lead">Uma aplicação para organizar safras, trabalhadores, serviços, pagamentos e adiantamentos com clareza no celular.</p>
         </div>
-        <div class="phone-mockup large reveal" aria-label="Representação visual da aplicação Caderno da Colheita de Café">
-          <div class="phone-notch"></div>
-          <div class="app-screen">
-            <div class="app-head"><span>Caderno da Safra</span><i></i></div>
-            <div class="app-banner"><small>Safra atual</small><strong>Colheita 2026</strong></div>
-            <div class="app-stats"><span><small>balaios</small><b>128</b></span><span><small>a pagar</small><b>R$ 840</b></span></div>
-            <div class="app-list"><i></i><span><b>João</b><small>12 balaios registrados</small></span><strong>R$ 360</strong></div>
-            <div class="app-list"><i></i><span><b>Maria</b><small>Pagamento realizado</small></span><strong>Pago</strong></div>
-            <div class="app-action">+ registrar trabalho</div>
+        <div class="case-hero-celular" role="img" aria-label="Desenho de um celular com a tela do Caderno da Colheita">
+          <div class="phone-mockup large" aria-hidden="true">
+            <div class="phone-notch"></div>
+            <div class="app-screen">
+              <div class="app-head"><span>Caderno da Safra</span><i></i></div>
+              <div class="app-banner"><small>Safra atual</small><strong>Colheita 2026</strong></div>
+              <div class="app-stats"><span><small>balaios</small><b>128</b></span><span><small>a pagar</small><b>R$ 840</b></span></div>
+              <div class="app-list"><i></i><span><b>João</b><small>12 balaios registrados</small></span><strong>R$ 360</strong></div>
+              <div class="app-list"><i></i><span><b>Maria</b><small>Pagamento realizado</small></span><strong>Pago</strong></div>
+              <div class="app-action">+ registrar trabalho</div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="case-content section-pad">
-      <div class="container case-layout">
-        <aside class="case-facts reveal">
-          <div><small>Meu papel</small><strong>Pesquisa, definição de fluxos, UX/UI e desenvolvimento da interface</strong></div>
-          <div><small>Público</small><strong>Usuária real responsável por uma pequena colheita de café</strong></div>
-          <div><small>Status</small><strong>Interface e fluxos principais em refinamento</strong></div>
-          <div><small>Plataforma</small><strong>Aplicação web mobile-first para uso no Android</strong></div>
-        </aside>
+    <div class="container case-layout">
+      <aside class="case-facts">
+        <div><small>Meu papel</small><strong>Levantamento de necessidades, definição de fluxos, UX/UI e desenvolvimento da interface</strong></div>
+        <div><small>Público</small><strong>Uma usuária real, responsável por uma pequena colheita de café</strong></div>
+        <div><small>Situação</small><strong>Interface e fluxos principais em refinamento</strong></div>
+        <div><small>Plataforma</small><strong>Aplicação web pensada para uso no celular Android</strong></div>
+      </aside>
 
-        <article class="case-article reveal">
-          <h2>O problema</h2>
-          <p>Registros de balaios, valores combinados, pagamentos e adiantamentos podem ficar espalhados em cadernos, mensagens e lembranças. Isso aumenta o risco de esquecimento, erro de cálculo e dificuldade para entender o que já foi pago.</p>
+      <article class="case-article">
+        <h2>O problema</h2>
+        <p>Registros de balaios, valores combinados, pagamentos e adiantamentos costumam ficar espalhados entre cadernos, mensagens e memória. Isso aumenta o risco de esquecimento, erro de cálculo e dificuldade para saber o que já foi pago.</p>
 
-          <h2>Uma solução pensada para uma pessoa real</h2>
-          <p>O projeto nasceu a partir das necessidades de uma usuária específica. Por isso, as decisões priorizam linguagem simples, botões claros, textos legíveis e acesso rápido às informações mais importantes, em vez de reproduzir um sistema administrativo genérico.</p>
+        <h2>Uma solução para uma pessoa real</h2>
+        <p>O projeto nasceu das necessidades de uma usuária específica. Por isso, as decisões priorizam linguagem simples, botões claros, textos legíveis e acesso rápido ao que é mais importante, em vez de copiar um sistema administrativo genérico.</p>
 
-          <h2>O que já está sendo desenvolvido</h2>
-          <div class="case-proof-grid">
-            <article><strong>Experiência mobile-first</strong><span>Telas e ações organizadas para uso frequente no celular.</span></article>
-            <article><strong>Formulários protegidos</strong><span>Prevenção de envio acidental e aviso antes de perder alterações não salvas.</span></article>
-            <article><strong>Regras financeiras definidas</strong><span>Fluxos de trabalho, pagamento, adiantamento e histórico tratados separadamente.</span></article>
-          </div>
+        <h2>O que já está pronto</h2>
+        <div class="case-proof-grid">
+          <article><strong>Uso no celular</strong><span>Telas e ações organizadas para o uso frequente no celular.</span></article>
+          <article><strong>Formulários protegidos</strong><span>Prevenção de envio acidental e aviso antes de perder alterações não salvas.</span></article>
+          <article><strong>Regras financeiras definidas</strong><span>Trabalho, pagamento, adiantamento e histórico tratados separadamente.</span></article>
+        </div>
 
-          <h2>Decisões de experiência</h2>
-          <ul>
-            <li>Informações prioritárias aparecem primeiro; detalhes secundários ficam em áreas expansíveis.</li>
-            <li>Botões dentro de formulários possuem comportamentos explícitos para evitar salvamentos acidentais.</li>
-            <li>A navegação protege alterações não salvas e oferece a opção de continuar preenchendo.</li>
-            <li>Dados de demonstração são identificados para não serem confundidos com registros reais.</li>
-            <li>A interface considera tamanho de texto, legibilidade e ações fáceis de tocar.</li>
-          </ul>
+        <h2>Decisões de experiência</h2>
+        <ul>
+          <li>As informações principais aparecem primeiro; os detalhes ficam em áreas que se expandem.</li>
+          <li>Os botões dos formulários têm comportamento explícito, para evitar salvamentos acidentais.</li>
+          <li>A navegação protege alterações não salvas e permite continuar preenchendo.</li>
+          <li>Dados de demonstração são identificados para não serem confundidos com registros reais.</li>
+          <li>A interface considera tamanho de texto, legibilidade e botões fáceis de tocar.</li>
+        </ul>
 
-          <h2>Próximas etapas</h2>
-          <ul>
-            <li>Concluir o refinamento dos fluxos e testar a aplicação com a usuária.</li>
-            <li>Adicionar persistência de dados e autenticação somente após validar a experiência.</li>
-            <li>Preparar uma demonstração pública sem dados pessoais.</li>
-            <li>Avaliar instalação como PWA ou empacotamento para Android.</li>
-          </ul>
+        <h2>Próximas etapas</h2>
+        <ul>
+          <li>Concluir o refinamento dos fluxos e testar com a usuária.</li>
+          <li>Adicionar armazenamento dos dados e login depois de validar a experiência.</li>
+          <li>Preparar uma demonstração pública sem dados pessoais.</li>
+          <li>Avaliar a instalação como PWA ou o empacotamento para Android.</li>
+        </ul>
 
-          <h2>Limites atuais</h2>
-          <p>Ainda não é um app Android finalizado: é uma aplicação web mobile-first em desenvolvimento, pensada para ser usada no celular. Salvar os dados de forma permanente e publicar uma versão aberta são as próximas etapas.</p>
+        <h2>Limites atuais</h2>
+        <p>Ainda não é um aplicativo Android finalizado: é uma aplicação web em desenvolvimento, pensada para ser usada no celular. Salvar os dados de forma permanente e publicar uma versão aberta são as próximas etapas.</p>
 
-          <h2>Aprendizados</h2>
-          <p>O projeto amplia minha experiência com levantamento de necessidades, desenho de fluxos, prevenção de erros, regras de negócio e criação de interfaces para pessoas que não necessariamente têm familiaridade com tecnologia.</p>
+        <h2>Aprendizados</h2>
+        <p>O projeto amplia minha experiência com levantamento de necessidades, desenho de fluxos, prevenção de erros, regras de negócio e criação de interfaces para pessoas que não têm familiaridade com tecnologia.</p>
 
-          <div class="next-project"><span>Outro estudo de caso</span><a href="tinea.html">← Conhecer Tinea</a></div>
-        </article>
-      </div>
-    </section>
+        <div class="next-project"><span>Outro projeto</span><a href="tinea.html">Tinea</a></div>
+      </article>
+    </div>
   </main>
-  <footer class="site-footer case-site-footer">
+
+  <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Josiane Bueno</strong><span>Desenvolvedora de software em formação.</span></div>
+      <p>© 2026 Josiane Bueno</p>
       <div class="footer-links">
         <a href="mailto:josiane.bueno.dev@gmail.com">E-mail</a>
         <a href="https://github.com/Satomoit" target="_blank" rel="noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/josiane-de-f%C3%A1tima-bueno-362461326/" target="_blank" rel="noreferrer">LinkedIn</a>
         <a href="../assets/docs/Curriculo-Josiane-Bueno.pdf" download="Curriculo-Josiane-Bueno.pdf">Currículo</a>
       </div>
-      <p>© 2026 Josiane Bueno.</p>
     </div>
   </footer>
 </body>

@@ -19,7 +19,7 @@
   };
 
   const preferredTheme = storage.get('portfolio-theme')
-    || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 
   root.dataset.theme = preferredTheme;
   updateThemeLabels();
@@ -43,7 +43,7 @@
 
   function updateThemeColor() {
     if (!themeColor) return;
-    themeColor.setAttribute('content', root.dataset.theme === 'dark' ? '#090910' : '#f7f6fb');
+    themeColor.setAttribute('content', root.dataset.theme === 'dark' ? '#1c1f1d' : '#eceee6');
   }
 
   const storedMotion = storage.get('portfolio-motion');

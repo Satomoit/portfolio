@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio de Josiane Bueno, estudante de Ciência da Computação e desenvolvedora de software em formação. Projetos web, aplicações, jogos e interfaces.">
+  <meta name="description" content="Portfólio de Josiane Bueno: sites, aplicativos e jogos. Disponível para trabalho remoto, de preferência em meio período.">
   <meta name="author" content="Josiane Bueno">
-  <meta name="theme-color" content="#090910">
+  <meta name="theme-color" content="#eceee6">
   <meta name="robots" content="index, follow">
 
   <meta property="og:title" content="Josiane Bueno | Desenvolvedora de software em formação">
@@ -20,16 +20,20 @@
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Josiane Bueno | Portfólio">
-  <meta name="twitter:description" content="Desenvolvimento de software, web, jogos e interfaces.">
+  <meta name="twitter:description" content="Sites, aplicativos, jogos e interfaces.">
   <meta name="twitter:image" content="https://satomoit.github.io/portfolio/assets/img/og-portfolio.png">
 
   <link rel="canonical" href="https://satomoit.github.io/portfolio/">
   <title>Josiane Bueno | Desenvolvedora de software em formação</title>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preload" href="assets/fonts/caveat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      var t = localStorage.getItem('portfolio-theme');
+      document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 
@@ -56,21 +60,12 @@
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <div class="noise" aria-hidden="true"></div>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
 
-  <header class="site-header" id="topo">
+  <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#topo" aria-label="Voltar ao início">
-        <span class="brand-mark">JB</span>
-        <span class="brand-text">
-          <strong>Josiane Bueno</strong>
-          <small>Desenvolvedora em formação</small>
-        </span>
-      </a>
+      <a class="brand" href="#conteudo">Josiane Bueno</a>
 
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">
+      <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">
         <span></span><span></span><span></span>
       </button>
 
@@ -83,10 +78,10 @@
       </nav>
 
       <div class="header-actions">
-        <button class="icon-button motion-toggle" type="button" aria-label="Desativar animações" title="Reduzir movimento">
+        <button class="icon-button motion-toggle" type="button" aria-label="Reduzir movimento" title="Reduzir movimento">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l2-6 4 12 2-6h5"/></svg>
         </button>
-        <button class="icon-button theme-toggle" type="button" aria-label="Ativar modo claro" title="Alternar tema">
+        <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema">
           <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
           <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8 8 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg>
         </button>
@@ -95,78 +90,120 @@
   </header>
 
   <main id="conteudo">
-    <section class="hero section-pad">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span class="status-dot"></span> Disponível para trabalho remoto, de preferência meio período</p>
-          <h1>Desenvolvedora de software <span>em formação.</span></h1>
-          <p class="hero-lead">Sou Josiane Bueno e cursei Ciência da Computação na PUC Minas até o 5º período. Desenvolvo aplicações web e mobile, interfaces e jogos com C/C++, JavaScript, TypeScript, React e Godot, juntando programação e criação visual.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#projetos">Ver projetos</a>
-            <a class="button secondary" href="#contato">Entrar em contato</a>
-            <a class="button secondary" href="assets/docs/Curriculo-Josiane-Bueno.pdf" download="Curriculo-Josiane-Bueno.pdf">Baixar currículo <span aria-hidden="true">↓</span></a>
+    <section class="abertura" aria-labelledby="nome">
+      <div class="container abertura-grade">
+        <div>
+          <h1 id="nome">Josiane Bueno</h1>
+          <p class="subtitulo-abertura">Desenvolvedora de software</p>
+          <p class="lead">Desenvolvo sites, aplicativos e jogos, unindo programação e design. Busco trabalho remoto, de preferência em meio período, como estágio, vaga júnior ou projetos freelance.</p>
+          <div class="botoes">
+            <a class="botao cheio" href="#projetos">Ver projetos</a>
+            <a class="botao" href="assets/docs/Curriculo-Josiane-Bueno.pdf" download="Curriculo-Josiane-Bueno.pdf">Baixar currículo (PDF)</a>
           </div>
-          <ul class="hero-meta" aria-label="Informações profissionais principais">
-            <li><strong>Localização</strong><span>Minas Gerais · remoto</span></li>
-            <li><strong>Formação</strong><span>Ciência da Computação</span></li>
-            <li><strong>Cursado até</strong><span>5º período</span></li>
-          </ul>
         </div>
 
-        <div class="hero-visual reveal" aria-label="Projetos e tecnologias em destaque">
-          <div class="showcase-card showcase-main">
-            <div class="showcase-image">
-              <img src="assets/img/tinea-preview.png" alt="Tela do site oficial do projeto Tinea">
-            </div>
-            <div class="showcase-caption">
-              <div><span>Projeto autoral</span><strong>Tinea</strong></div>
-              <small>Game design · Godot · Web · Arte</small>
-            </div>
-          </div>
-          <div class="showcase-card showcase-small showcase-harvest">
-            <span class="showcase-index">02</span>
-            <div><small>Aplicação mobile-first</small><strong>Caderno da Colheita</strong></div>
-          </div>
-          <div class="showcase-card showcase-small showcase-stack">
-            <small>Tecnologias principais</small>
-            <strong>C/C++ · TypeScript · React · Git</strong>
-          </div>
-        </div>
+        <aside class="ficha-catalogo" aria-label="Resumo">
+          <dl>
+            <div><dt>Formação</dt><dd>Ciência da Computação, PUC Minas (cursado até o 5º período)</dd></div>
+            <div><dt>Área</dt><dd>Web, mobile e jogos</dd></div>
+            <div><dt>Local</dt><dd>Minas Gerais</dd></div>
+            <div><dt>Modalidade</dt><dd>Remoto, de preferência meio período</dd></div>
+            <div><dt>Idiomas</dt><dd>Português, inglês e espanhol</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="container varal">
+        <h2 class="sr-only">Projetos em destaque</h2>
+        <svg class="varal-barbante" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 10 Q 500 70 1000 10"/>
+        </svg>
+        <ol>
+          <li class="folheto" style="--cor: var(--rosa)">
+            <a href="#tinea">
+              <span class="capa"><img src="assets/img/tinea-preview.png" alt=""></span>
+              <span class="titulo-folheto">Tinea</span>
+              <span class="ano">Jogo, 2026</span>
+            </a>
+          </li>
+          <li class="folheto" style="--cor: var(--verde)">
+            <a href="#caderno">
+              <span class="capa">
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 58V20"/><path d="M32 30c-10-2-16-10-16-20 10 0 16 8 16 20z"/><path d="M32 40c10-2 16-10 16-20-10 0-16 8-16 20z"/><circle cx="20" cy="46" r="5"/><circle cx="44" cy="50" r="5"/><circle cx="26" cy="56" r="4"/></svg>
+              </span>
+              <span class="titulo-folheto">Caderno da Colheita</span>
+              <span class="ano">Aplicação web, 2026</span>
+            </a>
+          </li>
+          <li class="folheto" style="--cor: var(--azul)">
+            <a href="#fgrcm">
+              <span class="capa">
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l20 8v14c0 13-8.5 23.5-20 30C20.5 51.5 12 41 12 28V14z"/><path d="M23 32l7 7 12-14"/></svg>
+              </span>
+              <span class="titulo-folheto">App FGRC-M</span>
+              <span class="ano">App mobile, 2026</span>
+            </a>
+          </li>
+          <li class="folheto" style="--cor: var(--amarelo)">
+            <a href="#labirinto">
+              <span class="capa"><img src="assets/img/labirinto-preview.png" alt=""></span>
+              <span class="titulo-folheto">Labirinto</span>
+              <span class="ano">Jogo em C, 2024</span>
+            </a>
+          </li>
+          <li class="folheto" style="--cor: var(--rosa)">
+            <a href="#gol">
+              <span class="capa">
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 44V14h48v30"/><path d="M8 22h48M8 30h48M8 38h48M20 14v30M32 14v30M44 14v30" stroke-width="1"/><circle cx="40" cy="54" r="6"/></svg>
+              </span>
+              <span class="titulo-folheto">Jogo do Gol</span>
+              <span class="ano">OpenGL, 2025</span>
+            </a>
+          </li>
+          <li class="folheto" style="--cor: var(--azul)">
+            <a href="#movedb">
+              <span class="capa">
+                <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="22" width="48" height="34" rx="2"/><path d="M8 22l6-12 44 8-2 4"/><path d="M20 12l-2 8M32 14l-2 8M44 16l-2 8"/><path d="M18 34h28M18 42h20"/></svg>
+              </span>
+              <span class="titulo-folheto">MoveDB</span>
+              <span class="ano">API em C#, 2025</span>
+            </a>
+          </li>
+        </ol>
+        <p class="varal-dica" aria-hidden="true">Deslize para ver todos os projetos</p>
       </div>
     </section>
 
-    <section class="section-pad projects-section" id="projetos">
+    <section class="secao" id="projetos" aria-labelledby="titulo-projetos">
       <div class="container">
-        <div class="section-title-row reveal">
-          <div class="section-heading compact">
-            <p class="eyebrow">Projetos selecionados</p>
-            <h2>Projetos em que trabalhei.</h2>
-          </div>
-          <a class="text-link" href="https://github.com/Satomoit?tab=repositories" target="_blank" rel="noreferrer">Todos os repositórios <span>↗</span></a>
+        <div class="secao-topo">
+          <h2 id="titulo-projetos">Projetos</h2>
+          <p>Os três primeiros são os principais. Cada um descreve o que eu fiz e traz o link para o código.</p>
         </div>
 
-        <div class="featured-projects">
-          <article class="project-card featured reveal">
-            <div class="project-visual tinea-visual">
-              <img src="assets/img/tinea-preview.png" alt="Página inicial do site oficial de Tinea" loading="lazy">
-              <span class="project-status">Em desenvolvimento</span>
+        <div class="fichas-grandes">
+          <article class="projeto" id="tinea">
+            <div class="projeto-imagem">
+              <img src="assets/img/tinea-preview.png" alt="Página inicial do site do Tinea, com chuva na janela e uma estante de livros">
             </div>
-            <div class="project-body">
-              <div class="project-number">01</div>
-              <p class="project-type">Projeto pessoal · jogo autoral e website</p>
+            <div class="projeto-texto">
+              <p class="meta"><span class="etiqueta">2026</span> <span class="status">Em desenvolvimento</span></p>
               <h3>Tinea</h3>
-              <p>Jogo narrativo independente sobre memória, luto e os vestígios deixados pelas pessoas. Sou responsável pela concepção, roteiro, documentação, prototipação em Godot, direção visual e website do projeto.</p>
-              <ul class="tag-list"><li>Godot</li><li>GDScript</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Krita</li><li>Aseprite</li></ul>
-              <div class="project-links">
-                <a class="button small primary" href="projetos/tinea.html">Ver estudo de caso</a>
-                <a class="button small ghost" href="https://satomoit.github.io/tinea-site/" target="_blank" rel="noreferrer">Site publicado ↗</a>
-                <a class="button small ghost" href="https://github.com/Satomoit/tinea-site" target="_blank" rel="noreferrer">Código ↗</a>
+              <p class="tipo">Jogo autoral e site, projeto pessoal</p>
+              <p>Jogo narrativo sobre memória, luto e o que as pessoas deixam para trás. Sou responsável pela ideia, roteiro, documentação, protótipo na Godot, direção de arte e site do projeto.</p>
+              <ul class="tags" aria-label="Tecnologias">
+                <li>Godot</li><li>GDScript</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Krita</li><li>Aseprite</li>
+              </ul>
+              <div class="botoes">
+                <a class="botao cheio pequeno" href="projetos/tinea.html">Ler sobre o projeto</a>
+                <a class="botao pequeno" href="https://satomoit.github.io/tinea-site/" target="_blank" rel="noreferrer">Ver o site</a>
+                <a class="botao pequeno" href="https://github.com/Satomoit/tinea-site" target="_blank" rel="noreferrer">Ver o código</a>
               </div>
             </div>
           </article>
 
-          <article class="project-card featured reverse reveal">
-            <div class="project-visual harvest-visual" aria-label="Representação visual da aplicação Caderno da Colheita de Café">
+          <article class="projeto" id="caderno">
+            <div class="projeto-imagem fundo-verde" role="img" aria-label="Desenho de um celular com a tela do Caderno da Colheita">
               <div class="phone-mockup" aria-hidden="true">
                 <div class="phone-notch"></div>
                 <div class="app-screen">
@@ -178,22 +215,23 @@
                   <div class="app-action">+ registrar trabalho</div>
                 </div>
               </div>
-              <span class="project-status">Interface em refinamento</span>
             </div>
-            <div class="project-body">
-              <div class="project-number">02</div>
-              <p class="project-type">Projeto pessoal · aplicação mobile-first</p>
+            <div class="projeto-texto">
+              <p class="meta"><span class="etiqueta">2026</span> <span class="status">Em refinamento</span></p>
               <h3>Caderno da Colheita de Café</h3>
-              <p>Aplicação pensada para uma usuária real organizar safras, trabalhadores, serviços, pagamentos e adiantamentos. O projeto prioriza clareza, prevenção de erros e facilidade de uso no celular.</p>
-              <ul class="tag-list"><li>React</li><li>TypeScript</li><li>UX/UI</li><li>Mobile-first</li><li>Formulários</li><li>Acessibilidade</li></ul>
-              <div class="project-links">
-                <a class="button small primary" href="projetos/caderno-colheita.html">Ver estudo de caso</a>
+              <p class="tipo">Aplicação web pensada para celular, projeto pessoal</p>
+              <p>Desenvolvida para uma usuária real organizar a colheita de café: safra, trabalhadores, serviços, pagamentos e adiantamentos. A prioridade é ser clara e evitar erros no uso pelo celular.</p>
+              <ul class="tags" aria-label="Tecnologias">
+                <li>React</li><li>TypeScript</li><li>UX/UI</li><li>Formulários</li><li>Acessibilidade</li>
+              </ul>
+              <div class="botoes">
+                <a class="botao cheio pequeno" href="projetos/caderno-colheita.html">Ler sobre o projeto</a>
               </div>
             </div>
           </article>
 
-          <article class="project-card featured reveal">
-            <div class="project-visual fgrcm-visual" aria-label="Representação visual do aplicativo FGRC-M">
+          <article class="projeto" id="fgrcm">
+            <div class="projeto-imagem fundo-azul" role="img" aria-label="Desenho de um celular com a tela de resultado do App FGRC-M">
               <div class="phone-mockup fgrcm-phone" aria-hidden="true">
                 <div class="phone-notch"></div>
                 <div class="app-screen">
@@ -205,201 +243,170 @@
                   <div class="app-action">ver recomendações</div>
                 </div>
               </div>
-              <span class="project-status">Versão 1.2.0</span>
             </div>
-            <div class="project-body">
-              <div class="project-number">03</div>
-              <p class="project-type">Projeto acadêmico em equipe · aplicativo mobile</p>
+            <div class="projeto-texto">
+              <p class="meta"><span class="etiqueta">2026</span> <span class="status">Versão 1.2.0</span></p>
               <h3>App FGRC-M</h3>
-              <p>Aplicativo para prefeituras avaliarem seus riscos cibernéticos: 32 perguntas, nota de 0 a 100, recomendações e relatório em PDF. Fiz as telas de recuperar senha e de perfil e conduzi a integração do projeto: rotas, Supabase, armazenamento local, área administrativa e testes no computador e no celular.</p>
-              <ul class="tag-list"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Supabase</li><li>Testes</li><li>Android</li></ul>
-              <div class="project-links">
-                <a class="button small primary" href="https://github.com/Satomoit/FRAMEWORK-FGRC-M-APP" target="_blank" rel="noreferrer">Ver código ↗</a>
+              <p class="tipo">Aplicativo mobile, projeto acadêmico em equipe</p>
+              <p>Aplicativo para prefeituras avaliarem seus riscos cibernéticos: 32 perguntas, nota de 0 a 100, recomendações e relatório em PDF. Desenvolvi as telas de recuperação de senha e de perfil e conduzi a integração do projeto: rotas, Supabase, armazenamento local, área administrativa e testes no computador e no celular.</p>
+              <ul class="tags" aria-label="Tecnologias">
+                <li>React Native</li><li>Expo</li><li>TypeScript</li><li>Supabase</li><li>Testes</li><li>Android</li>
+              </ul>
+              <div class="botoes">
+                <a class="botao cheio pequeno" href="https://github.com/Satomoit/FRAMEWORK-FGRC-M-APP" target="_blank" rel="noreferrer">Ver o código</a>
               </div>
             </div>
           </article>
         </div>
 
-        <div class="subsection-title reveal">
-          <div><p class="eyebrow">Outros trabalhos</p><h3>Projetos acadêmicos selecionados</h3></div>
-          <p>Outros exercícios e estudos da faculdade estão no meu GitHub.</p>
-        </div>
+        <div class="outros">
+          <h3 class="subtitulo">Outros projetos acadêmicos</h3>
+          <p>Os demais exercícios e estudos estão no <a href="https://github.com/Satomoit?tab=repositories" target="_blank" rel="noreferrer">meu GitHub</a>.</p>
 
-        <div class="project-grid">
-          <article class="mini-project reveal">
-            <img src="assets/img/labirinto-preview.png" alt="Tela do MiniGame Labirinto" loading="lazy">
-            <div class="mini-project-body">
-              <p class="project-type">Projeto acadêmico em equipe</p>
-              <h3>MiniGame Labirinto</h3>
-              <p>Participei do desenvolvimento de um jogo em C/C++ com coleta de moedas, obstáculos, inimigo perseguidor, HUD e condições de vitória.</p>
-              <span>C · C++ · graphics.h · lógica de jogos</span>
-              <a href="https://github.com/Satomoit/MiniGame_Labirinto" target="_blank" rel="noreferrer">Ver repositório ↗</a>
-            </div>
-          </article>
+          <div class="fichas-pequenas">
+            <article class="ficha" id="labirinto">
+              <div class="capa-ficha"><img src="assets/img/labirinto-preview.png" alt="Tela do MiniGame Labirinto, com o labirinto, moedas e o inimigo" loading="lazy"></div>
+              <p class="meta"><span class="etiqueta">2024</span> <span class="status">Em grupo</span></p>
+              <h4>MiniGame Labirinto</h4>
+              <p>Jogo em C/C++ com moedas, bombas, inimigo que persegue o jogador, placar e telas de vitória e derrota.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>C</li><li>C++</li><li>graphics.h</li></ul>
+              <div class="links-ficha"><a href="https://github.com/Satomoit/MiniGame_Labirinto" target="_blank" rel="noreferrer">Ver o código</a></div>
+            </article>
 
-          <article class="mini-project reveal">
-            <div class="mini-project-placeholder gol-placeholder" aria-hidden="true"><span>3D</span><i></i></div>
-            <div class="mini-project-body">
-              <p class="project-type">Computação gráfica</p>
-              <h3>Jogo do Gol 3D</h3>
-              <p>Projeto em C++ com OpenGL e GLUT, incluindo modelagem de cena, câmera, animação, placar e colisões simples.</p>
-              <span>C++ · OpenGL · GLUT · computação gráfica</span>
-              <div class="mini-project-links"><a href="https://www.youtube.com/watch?v=wq-q5d4Wm-g" target="_blank" rel="noreferrer">Ver demonstração ↗</a><a href="https://github.com/Satomoit/Projeto-Gol_OpenGL" target="_blank" rel="noreferrer">Ver código ↗</a></div>
-            </div>
-          </article>
+            <article class="ficha" id="gol">
+              <div class="capa-ficha capa-texto capa-gol" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M8 44V14h48v30"/><path d="M8 22h48M8 30h48M8 38h48M20 14v30M32 14v30M44 14v30" stroke-width="1"/><circle cx="40" cy="54" r="6"/></svg>
+              </div>
+              <p class="meta"><span class="etiqueta">2025</span></p>
+              <h4>Jogo do Gol 3D</h4>
+              <p>Jogo de pênaltis em 3D, com câmera giratória, goleiro automático e placar de chutes, gols e erros.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>C++</li><li>OpenGL</li><li>GLUT</li></ul>
+              <div class="links-ficha">
+                <a href="https://www.youtube.com/watch?v=wq-q5d4Wm-g" target="_blank" rel="noreferrer">Ver o vídeo</a>
+                <a href="https://github.com/Satomoit/Projeto-Gol_OpenGL" target="_blank" rel="noreferrer">Ver o código</a>
+              </div>
+            </article>
 
-          <article class="mini-project reveal">
-            <div class="mini-project-placeholder movedb-placeholder" aria-hidden="true"><span>MoveDB</span><i></i></div>
-            <div class="mini-project-body">
-              <p class="project-type">Back-end acadêmico</p>
-              <h3>MoveDB</h3>
-              <p>API REST em C# com ASP.NET Core para cadastro e consulta de filmes, organizada em camadas e documentada com Swagger.</p>
-              <span>C# · ASP.NET Core · API REST · Swagger</span>
-              <a href="https://github.com/Satomoit/MoveDB" target="_blank" rel="noreferrer">Ver repositório ↗</a>
-            </div>
-          </article>
+            <article class="ficha" id="movedb">
+              <div class="capa-ficha capa-texto capa-movedb" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><rect x="8" y="22" width="48" height="34" rx="2"/><path d="M8 22l6-12 44 8-2 4"/><path d="M20 12l-2 8M32 14l-2 8M44 16l-2 8"/><path d="M18 34h28M18 42h20"/></svg>
+              </div>
+              <p class="meta"><span class="etiqueta">2025</span></p>
+              <h4>MoveDB</h4>
+              <p>API REST para cadastrar e consultar filmes, organizada em camadas e documentada com Swagger.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>C#</li><li>ASP.NET Core</li><li>Swagger</li></ul>
+              <div class="links-ficha"><a href="https://github.com/Satomoit/MoveDB" target="_blank" rel="noreferrer">Ver o código</a></div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section-pad experience-section" id="experiencia">
-      <div class="container experience-grid">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Experiência e formação</p>
-          <h2>Monitoria, faculdade e idiomas.</h2>
-          <p class="section-side-copy">A monitoria fortaleceu minha comunicação, organização e capacidade de explicar problemas técnicos com clareza.</p>
+    <section class="secao" id="experiencia" aria-labelledby="titulo-experiencia">
+      <div class="container experiencia-grade">
+        <div class="intro">
+          <h2 id="titulo-experiencia">Experiência e formação</h2>
+          <p>A monitoria me ensinou a explicar conteúdos técnicos com clareza e a apoiar pessoas com níveis de conhecimento diferentes.</p>
         </div>
 
-        <div class="timeline reveal">
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <p class="timeline-date">Março a junho de 2025 · Outubro a novembro de 2025</p>
+        <div class="lista-experiencia">
+          <article>
+            <p class="quando">Mar. a jun. de 2025 e out. a nov. de 2025</p>
             <h3>Monitora de Ciência da Computação</h3>
-            <p class="timeline-place">PUC Minas · Poços de Caldas</p>
+            <p class="onde">PUC Minas, Poços de Caldas</p>
             <ul>
               <li>Atendimento a alunos em dúvidas de programação e atividades práticas.</li>
-              <li>Apoio à coordenação, professores e rotina dos laboratórios.</li>
-              <li>Atualização de conteúdos do curso em WordPress.</li>
-              <li>Criação de artes, materiais digitais e conteúdo para divulgação.</li>
+              <li>Apoio à coordenação, aos professores e à rotina dos laboratórios.</li>
+              <li>Atualização do conteúdo do curso no WordPress.</li>
+              <li>Criação de artes e materiais de divulgação.</li>
             </ul>
           </article>
 
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <p class="timeline-date">2024 a 2026 · cursado até o 5º período</p>
+          <article>
+            <p class="quando">2024 a 2026</p>
             <h3>Bacharelado em Ciência da Computação</h3>
-            <p class="timeline-place">PUC Minas · Poços de Caldas</p>
-            <p>Disciplinas de desenvolvimento de software, estruturas de dados, computação gráfica, arquitetura de computadores, compiladores, bancos de dados e outras áreas da computação.</p>
+            <p class="onde">PUC Minas, cursado até o 5º período</p>
+            <p>Disciplinas de desenvolvimento de software, estruturas de dados, computação gráfica, arquitetura de computadores, compiladores e bancos de dados.</p>
           </article>
 
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <p class="timeline-date">Idiomas</p>
+          <article>
+            <p class="quando">Idiomas</p>
             <h3>Português, inglês e espanhol</h3>
-            <p class="timeline-place">Português nativo · Inglês intermediário · Espanhol intermediário</p>
+            <p>Português nativo, inglês e espanhol em nível intermediário.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section-pad skills-section" id="habilidades">
+    <section class="secao" id="habilidades" aria-labelledby="titulo-habilidades">
       <div class="container">
-        <div class="section-title-row reveal">
-          <div class="section-heading compact">
-            <p class="eyebrow">Habilidades</p>
-            <h2>Tecnologias que eu uso.</h2>
+        <div class="secao-topo">
+          <h2 id="titulo-habilidades">Habilidades</h2>
+          <p>Organizadas entre o que uso com frequência, o que já usei em projetos e o que estou estudando.</p>
+        </div>
+
+        <div class="habilidades-grade">
+          <div>
+            <h3>Uso com frequência</h3>
+            <ul class="tags"><li>C</li><li>C++</li><li>JavaScript</li><li>TypeScript</li><li>HTML</li><li>CSS</li><li>Git e GitHub</li></ul>
           </div>
-          <p class="section-side-copy">Separei o que uso no dia a dia, o que já usei em projetos e o que ainda estou estudando.</p>
-        </div>
-
-        <div class="skills-grid">
-          <article class="skill-card reveal">
-            <div class="skill-icon">01</div>
-            <h3>Tecnologias principais</h3>
-            <p>Base mais frequente nos meus projetos e na graduação.</p>
-            <div class="skill-pills"><span>C</span><span>C++</span><span>JavaScript</span><span>TypeScript</span><span>HTML</span><span>CSS</span><span>Git</span><span>GitHub</span></div>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-icon">02</div>
-            <h3>Experiência em projetos</h3>
-            <p>Tecnologias usadas em aplicações, jogos e trabalhos acadêmicos.</p>
-            <div class="skill-pills"><span>React</span><span>React Native / Expo</span><span>Supabase</span><span>Testes automatizados</span><span>C# / .NET (básico)</span><span>Docker (básico)</span><span>Godot</span><span>GDScript</span><span>OpenGL</span><span>GLUT</span><span>WordPress</span></div>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-icon">03</div>
-            <h3>Criação e interfaces</h3>
-            <p>Competências visuais que complementam meu trabalho técnico.</p>
-            <div class="skill-pills"><span>UX/UI</span><span>Pixel art</span><span>Krita</span><span>Aseprite</span><span>Photoshop</span><span>Canva</span><span>Ilustração</span><span>Edição visual</span></div>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-icon">04</div>
-            <h3>Em desenvolvimento</h3>
-            <p>Conhecimentos que estou aprofundando em novos projetos e disciplinas.</p>
-            <div class="skill-pills"><span>SQL</span><span>Bancos de dados</span><span>Java</span><span>Python</span><span>Node.js / Express</span><span>Publicação e deploy</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-pad about" id="sobre">
-      <div class="container about-grid">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Sobre mim</p>
-          <h2>Programação com atenção à experiência e à comunicação visual.</h2>
-        </div>
-        <div class="about-content reveal">
-          <p>Cursei Ciência da Computação na PUC Minas até o 5º período e gosto de projetos que juntam desenvolvimento, experiência do usuário e criatividade. Tenho interesse especial em aplicações web e mobile, interfaces, jogos narrativos e computação gráfica.</p>
-          <p>Minha experiência como monitora também me ensinou a ouvir, explicar problemas com clareza, apoiar pessoas com níveis diferentes de conhecimento e colaborar com demandas técnicas e visuais.</p>
-          <p>Hoje busco uma oportunidade remota (home office), de preferência meio período. Estou aberta a estágio, vaga júnior e projetos freelance.</p>
-          <div class="about-highlights">
-            <article><strong>Desenvolvimento</strong><span>Web, aplicações, lógica e interfaces</span></article>
-            <article><strong>Criação</strong><span>Arte digital, UI e narrativa</span></article>
-            <article><strong>Colaboração</strong><span>Suporte, organização e comunicação</span></article>
+          <div>
+            <h3>Já usei em projetos</h3>
+            <ul class="tags"><li>React</li><li>React Native e Expo</li><li>Supabase</li><li>Testes automatizados</li><li>C# e .NET</li><li>Docker</li><li>Godot e GDScript</li><li>OpenGL e GLUT</li><li>WordPress</li></ul>
+          </div>
+          <div>
+            <h3>Design e criação</h3>
+            <ul class="tags"><li>UX/UI</li><li>Pixel art</li><li>Krita</li><li>Aseprite</li><li>Photoshop</li><li>Canva</li><li>Ilustração</li></ul>
+          </div>
+          <div>
+            <h3>Estudando</h3>
+            <ul class="tags"><li>SQL e bancos de dados</li><li>Java</li><li>Python</li><li>Node.js e Express</li><li>Publicação e hospedagem</li></ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section-pad services-section" id="servicos">
-      <div class="container">
-        <div class="section-title-row reveal">
-          <div class="section-heading compact">
-            <p class="eyebrow">Como posso contribuir</p>
-            <h2>Serviços compatíveis com minha experiência atual.</h2>
-          </div>
-          <p class="section-side-copy">Antes de começar, combino com você o que vai ser entregue e o prazo.</p>
-        </div>
-
-        <div class="services-grid">
-          <article class="service-card reveal"><span>01</span><h3>Sites e portfólios</h3><p>Portfólios pessoais, landing pages e sites institucionais simples, responsivos e acessíveis.</p></article>
-          <article class="service-card reveal"><span>02</span><h3>Interfaces e protótipos</h3><p>Estruturação de telas, fluxos, componentes e protótipos para aplicações web e mobile-first.</p></article>
-          <article class="service-card reveal"><span>03</span><h3>WordPress e conteúdo</h3><p>Atualização de páginas, organização de conteúdo e manutenção visual de sites já existentes.</p></article>
-          <article class="service-card reveal"><span>04</span><h3>Materiais visuais</h3><p>Artes digitais, elementos de interface, pixel art e materiais de divulgação para projetos.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section section-pad" id="contato">
-      <div class="container contact-card reveal">
+    <section class="secao" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container sobre-grade">
         <div>
-          <p class="eyebrow">Contato</p>
-          <h2>Vamos conversar sobre uma oportunidade ou projeto?</h2>
-          <p>Estou disponível para trabalho remoto: estágio, vaga júnior ou freelance, de preferência meio período.</p>
+          <h2 id="titulo-sobre">Sobre mim</h2>
         </div>
-        <div class="contact-actions">
-          <a class="button primary" href="mailto:josiane.bueno.dev@gmail.com?subject=Contato%20pelo%20portf%C3%B3lio">Enviar e-mail</a>
-          <a class="button secondary" href="https://www.linkedin.com/in/josiane-de-f%C3%A1tima-bueno-362461326/" target="_blank" rel="noreferrer">Falar pelo LinkedIn ↗</a>
-          <a class="button secondary" href="https://github.com/Satomoit" target="_blank" rel="noreferrer">Conhecer meu GitHub ↗</a>
-          <a class="button secondary" href="assets/docs/Curriculo-Josiane-Bueno.pdf" download="Curriculo-Josiane-Bueno.pdf">Baixar currículo ↓</a>
+        <div class="sobre-texto">
+          <p>Cursei Ciência da Computação na PUC Minas até o 5º período. Gosto de projetos que unem programação, cuidado com quem vai usar e um pouco de arte, como sites, aplicativos, jogos narrativos e computação gráfica.</p>
+          <p>Como monitora do curso, aprendi a ouvir, explicar com paciência e apoiar quem está começando. Também cuidei de conteúdo no WordPress e criei artes de divulgação.</p>
+          <p>Uso o nome Satomoit nos meus desenhos e jogos.</p>
+
+          <div class="posso-ajudar">
+            <h3>Serviços</h3>
+            <ul>
+              <li>Sites e portfólios simples, rápidos e acessíveis</li>
+              <li>Telas e protótipos para aplicativos web e mobile</li>
+              <li>Atualização de sites em WordPress</li>
+              <li>Artes, pixel art e materiais de divulgação</li>
+            </ul>
+            <p>O escopo e o prazo são combinados antes do início do trabalho.</p>
+          </div>
         </div>
-        <div class="contact-details">
-          <a class="contact-detail-link" href="mailto:josiane.bueno.dev@gmail.com"><small>E-mail</small><b>josiane.bueno.dev@gmail.com</b></a>
-          <span><small>Localização</small>Minas Gerais</span>
-          <span><small>Disponibilidade</small>Remoto · de preferência meio período</span>
-          <span><small>Identidade criativa</small>Satomoit</span>
+      </div>
+    </section>
+
+    <section class="secao" id="contato" aria-labelledby="titulo-contato">
+      <div class="container">
+        <div class="contato">
+          <div class="contato-mensagem">
+            <h2 id="titulo-contato">Contato</h2>
+            <p>Estou disponível para trabalho remoto, de preferência em meio período: estágio, vaga júnior ou projetos freelance. O e-mail é a forma mais rápida de falar comigo.</p>
+            <div class="botoes">
+              <a class="botao cheio" href="mailto:josiane.bueno.dev@gmail.com?subject=Contato%20pelo%20portf%C3%B3lio">Enviar e-mail</a>
+              <a class="botao" href="assets/docs/Curriculo-Josiane-Bueno.pdf" download="Curriculo-Josiane-Bueno.pdf">Baixar currículo (PDF)</a>
+            </div>
+          </div>
+          <dl class="contato-dados">
+            <div><dt>E-mail</dt><dd><a href="mailto:josiane.bueno.dev@gmail.com">josiane.bueno.dev@gmail.com</a></dd></div>
+            <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/josiane-de-f%C3%A1tima-bueno-362461326/" target="_blank" rel="noreferrer">Josiane de Fátima Bueno</a></dd></div>
+            <div><dt>GitHub</dt><dd><a href="https://github.com/Satomoit" target="_blank" rel="noreferrer">Satomoit</a></dd></div>
+            <div><dt>Local</dt><dd>Minas Gerais, Brasil</dd></div>
+          </dl>
         </div>
       </div>
     </section>
@@ -407,15 +414,13 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Josiane Bueno</strong><span>Desenvolvedora de software em formação.</span></div>
+      <p>© <span id="current-year">2026</span> Josiane Bueno</p>
       <div class="footer-links">
         <a href="https://github.com/Satomoit" target="_blank" rel="noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/josiane-de-f%C3%A1tima-bueno-362461326/" target="_blank" rel="noreferrer">LinkedIn</a>
         <a href="mailto:josiane.bueno.dev@gmail.com">E-mail</a>
-        <a href="assets/docs/Curriculo-Josiane-Bueno.pdf" download="Curriculo-Josiane-Bueno.pdf">Currículo</a>
-        <a href="#topo">Voltar ao topo ↑</a>
+        <a href="#conteudo">Voltar ao topo</a>
       </div>
-      <p>© <span id="current-year"></span> Josiane Bueno. Feito com HTML, CSS e JavaScript.</p>
     </div>
   </footer>
 </body>

@@ -18,7 +18,7 @@
 
 Este repositório contém o código-fonte do meu portfólio profissional. O site reúne minha formação, minha experiência como monitora de Ciência da Computação, habilidades técnicas e criativas, currículo e projetos.
 
-O projeto foi desenvolvido sem frameworks, utilizando HTML, CSS e JavaScript, com foco em desempenho, responsividade, acessibilidade e manutenção simples.
+O projeto foi desenvolvido sem frameworks, utilizando HTML, CSS e JavaScript, com foco em desempenho, responsividade, acessibilidade e manutenção simples. As fontes ficam dentro do próprio projeto, sem depender de serviços externos.
 
 ## Projetos apresentados
 
@@ -61,6 +61,8 @@ portfolio/
 │   │   └── style.css
 │   ├── docs/
 │   │   └── Curriculo-Josiane-Bueno.pdf
+│   ├── fonts/
+│   │   └── (Source Sans 3, Caveat e Courier Prime, licença OFL)
 │   ├── img/
 │   │   ├── favicon.svg
 │   │   ├── labirinto-preview.png
