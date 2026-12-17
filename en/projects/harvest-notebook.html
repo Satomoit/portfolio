@@ -47,15 +47,18 @@
     <section class="case-hero">
       <div class="container case-hero-grid">
         <div>
-          <p class="tipo">Personal project, web app in development</p>
+          <p class="tipo">Personal project, installable mobile app</p>
           <h1>Caderno da Colheita de Café</h1>
           <p class="case-lead">A "coffee harvest notebook": an app to keep track of the season, workers, tasks, payments and advances, designed to be clear on a phone.</p>
+          <div class="botoes">
+            <a class="botao cheio" href="../../caderno/" target="_blank" rel="noopener">Open the app (in Portuguese)</a>
+          </div>
         </div>
         <div class="case-hero-celular" role="img" aria-label="Drawing of a phone showing the Caderno da Colheita app">
           <div class="phone-mockup large" aria-hidden="true">
             <div class="phone-notch"></div>
             <div class="app-screen">
-              <div class="app-head"><span>Caderno da Safra</span><i></i></div>
+              <div class="app-head"><span>Caderno da Colheita</span><i></i></div>
               <div class="app-banner"><small>Safra atual</small><strong>Colheita 2026</strong></div>
               <div class="app-stats"><span><small>balaios</small><b>128</b></span><span><small>a pagar</small><b>R$ 840</b></span></div>
               <div class="app-list"><i></i><span><b>João</b><small>12 balaios registrados</small></span><strong>R$ 360</strong></div>
@@ -71,8 +74,8 @@
       <aside class="case-facts">
         <div><small>My role</small><strong>Requirements gathering, user flows, UX/UI and front-end development</strong></div>
         <div><small>Audience</small><strong>A real user who runs a small coffee harvest</strong></div>
-        <div><small>Status</small><strong>Interface and main flows being refined</strong></div>
-        <div><small>Platform</small><strong>Web app designed for Android phones</strong></div>
+        <div><small>Status</small><strong>Version 0.3 published, being tested with the user</strong></div>
+        <div><small>Platform</small><strong>Installable web app (PWA) that works offline</strong></div>
       </aside>
 
       <article class="case-article">
@@ -84,9 +87,9 @@
 
         <h2>What is already done</h2>
         <div class="case-proof-grid">
-          <article><strong>Built for phones</strong><span>Screens and actions organized for frequent use on a phone.</span></article>
-          <article><strong>Protected forms</strong><span>Accidental submissions are prevented, and unsaved changes trigger a warning.</span></article>
-          <article><strong>Clear payment rules</strong><span>Work, payments, advances and history are handled separately.</span></article>
+          <article><strong>Installs on the phone</strong><span>It gets a home screen icon and opens without internet, which is common on farms.</span></article>
+          <article><strong>Data stays on the device</strong><span>No account, server or cloud. Backups are locked with a password, and an optional PIN locks the app.</span></article>
+          <article><strong>Tested rules</strong><span>Work, payments, advances and sales follow separate rules, covered by more than 100 automated tests.</span></article>
         </div>
 
         <h2>Experience decisions</h2>
@@ -95,19 +98,19 @@
           <li>Form buttons have explicit behavior to avoid saving by accident.</li>
           <li>Navigation protects unsaved changes and lets the user keep filling in the form.</li>
           <li>Demo data is clearly labeled so it is never confused with real records.</li>
+          <li>Harvest amounts and money can attract theft, so nothing leaves the phone: there is no server and the app blocks any outside connection.</li>
+          <li>A record that other records depend on cannot be deleted without a warning, so no amount disappears from the totals.</li>
           <li>The interface takes text size, readability and easy-to-tap buttons into account.</li>
         </ul>
 
         <h2>Next steps</h2>
         <ul>
-          <li>Finish refining the flows and test them with the user.</li>
-          <li>Add data storage and sign-in after the experience is validated.</li>
-          <li>Prepare a public demo without personal data.</li>
-          <li>Evaluate installing it as a PWA or packaging it for Android.</li>
+          <li>Test it in daily use with the user and adjust the flows.</li>
+          <li>Consider publishing it on the Play Store.</li>
         </ul>
 
         <h2>Current limits</h2>
-        <p>It is not a finished Android app yet: it is a web app in development, designed to be used on a phone. Saving data permanently and publishing an open version are the next steps.</p>
+        <p>Each phone has its own notebook, and data does not sync between devices on its own: moving it to another phone is done with the backup file. Visitors can try the app with fictional sample data.</p>
 
         <h2>What I am learning</h2>
         <p>This project is growing my experience with requirements gathering, flow design, error prevention, business rules and building interfaces for people who are not used to technology.</p>

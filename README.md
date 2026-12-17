@@ -23,7 +23,7 @@ O projeto foi desenvolvido sem frameworks, utilizando HTML, CSS e JavaScript, co
 ## Projetos apresentados
 
 - **Tinea:** jogo narrativo autoral em desenvolvimento, com prototipação em Godot, documentação, roteiro, direção visual e website próprio.
-- **Caderno da Colheita de Café:** aplicação web mobile-first criada para organizar trabalhadores, serviços, pagamentos e informações de uma pequena colheita.
+- **Caderno da Colheita de Café:** app instalável para celular que organiza trabalhadores, serviços, pagamentos e vendas de uma pequena colheita. Funciona sem internet e guarda os dados só no aparelho. A versão publicada fica em `caderno/` (abre em [satomoit.github.io/portfolio/caderno](https://satomoit.github.io/portfolio/caderno/)); o código-fonte do app é privado.
 - **App FGRC-M:** aplicativo mobile em equipe (React Native, Expo, TypeScript e Supabase) para autoavaliação de riscos cibernéticos em prefeituras. Conduzi a integração do projeto.
 - **MiniGame Labirinto:** jogo acadêmico em C/C++ com movimentação, colisões, coleta de itens, inimigo perseguidor e pontuação.
 - **Projeto Gol:** projeto de computação gráfica desenvolvido com C++, OpenGL e GLUT.

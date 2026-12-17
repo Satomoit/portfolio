@@ -47,15 +47,18 @@
     <section class="case-hero">
       <div class="container case-hero-grid">
         <div>
-          <p class="tipo">Projeto pessoal, aplicação web em desenvolvimento</p>
+          <p class="tipo">Projeto pessoal, app instalável para celular</p>
           <h1>Caderno da Colheita de Café</h1>
-          <p class="case-lead">Uma aplicação para organizar safras, trabalhadores, serviços, pagamentos e adiantamentos com clareza no celular.</p>
+          <p class="case-lead">Um app para organizar safras, trabalhadores, serviços, pagamentos e adiantamentos com clareza no celular.</p>
+          <div class="botoes">
+            <a class="botao cheio" href="../caderno/" target="_blank" rel="noopener">Abrir o app</a>
+          </div>
         </div>
         <div class="case-hero-celular" role="img" aria-label="Desenho de um celular com a tela do Caderno da Colheita">
           <div class="phone-mockup large" aria-hidden="true">
             <div class="phone-notch"></div>
             <div class="app-screen">
-              <div class="app-head"><span>Caderno da Safra</span><i></i></div>
+              <div class="app-head"><span>Caderno da Colheita</span><i></i></div>
               <div class="app-banner"><small>Safra atual</small><strong>Colheita 2026</strong></div>
               <div class="app-stats"><span><small>balaios</small><b>128</b></span><span><small>a pagar</small><b>R$ 840</b></span></div>
               <div class="app-list"><i></i><span><b>João</b><small>12 balaios registrados</small></span><strong>R$ 360</strong></div>
@@ -71,8 +74,8 @@
       <aside class="case-facts">
         <div><small>Meu papel</small><strong>Levantamento de necessidades, definição de fluxos, UX/UI e desenvolvimento da interface</strong></div>
         <div><small>Público</small><strong>Uma usuária real, responsável por uma pequena colheita de café</strong></div>
-        <div><small>Situação</small><strong>Interface e fluxos principais em refinamento</strong></div>
-        <div><small>Plataforma</small><strong>Aplicação web pensada para uso no celular Android</strong></div>
+        <div><small>Situação</small><strong>Versão 0.3 publicada, em teste com a usuária</strong></div>
+        <div><small>Plataforma</small><strong>App web instalável (PWA) que funciona sem internet</strong></div>
       </aside>
 
       <article class="case-article">
@@ -84,9 +87,9 @@
 
         <h2>O que já está pronto</h2>
         <div class="case-proof-grid">
-          <article><strong>Uso no celular</strong><span>Telas e ações organizadas para o uso frequente no celular.</span></article>
-          <article><strong>Formulários protegidos</strong><span>Prevenção de envio acidental e aviso antes de perder alterações não salvas.</span></article>
-          <article><strong>Regras financeiras definidas</strong><span>Trabalho, pagamento, adiantamento e histórico tratados separadamente.</span></article>
+          <article><strong>Instala no celular</strong><span>Ganha ícone na tela inicial e abre mesmo sem internet, que é comum na roça.</span></article>
+          <article><strong>Dados só no aparelho</strong><span>Sem conta, servidor ou nuvem. A cópia de segurança sai trancada com senha e dá para ligar um PIN.</span></article>
+          <article><strong>Regras testadas</strong><span>Trabalho, pagamento, adiantamento e vendas com regras separadas e mais de 100 testes automatizados.</span></article>
         </div>
 
         <h2>Decisões de experiência</h2>
@@ -95,19 +98,19 @@
           <li>Os botões dos formulários têm comportamento explícito, para evitar salvamentos acidentais.</li>
           <li>A navegação protege alterações não salvas e permite continuar preenchendo.</li>
           <li>Dados de demonstração são identificados para não serem confundidos com registros reais.</li>
+          <li>Quantidade de sacas e valores podem atrair roubo, então nada sai do celular: o app não tem servidor e bloqueia qualquer envio para fora.</li>
+          <li>Um cadastro com registros não pode ser apagado sem aviso, para nenhum valor sumir das contas.</li>
           <li>A interface considera tamanho de texto, legibilidade e botões fáceis de tocar.</li>
         </ul>
 
         <h2>Próximas etapas</h2>
         <ul>
-          <li>Concluir o refinamento dos fluxos e testar com a usuária.</li>
-          <li>Adicionar armazenamento dos dados e login depois de validar a experiência.</li>
-          <li>Preparar uma demonstração pública sem dados pessoais.</li>
-          <li>Avaliar a instalação como PWA ou o empacotamento para Android.</li>
+          <li>Testar no dia a dia com a usuária e ajustar os fluxos.</li>
+          <li>Avaliar a publicação na Play Store.</li>
         </ul>
 
         <h2>Limites atuais</h2>
-        <p>Ainda não é um aplicativo Android finalizado: é uma aplicação web em desenvolvimento, pensada para ser usada no celular. Salvar os dados de forma permanente e publicar uma versão aberta são as próximas etapas.</p>
+        <p>Cada celular tem o próprio caderno, e os dados não se sincronizam sozinhos entre aparelhos: para passar de um para outro, usa-se a cópia de segurança. Quem abrir o app por aqui pode conhecer com dados de exemplo fictícios.</p>
 
         <h2>Aprendizados</h2>
         <p>O projeto amplia minha experiência com levantamento de necessidades, desenho de fluxos, prevenção de erros, regras de negócio e criação de interfaces para pessoas que não têm familiaridade com tecnologia.</p>
